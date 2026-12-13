@@ -6,7 +6,7 @@
  },
  "id": "stop",
  "ariete": {
-  "nombre": "Sol de tarde",
+  "nombre": "Contraluz",
   "codigo": "def ariete(X):\n    X = T.rotacion(X, 3)                                 # cámara torcida, 18 grados\n    X = T.desplazamiento(X, 3)                           # señal fuera del centro\n    X = T.tinte(X, 4)                                    # dominante de color, 40 %\n    return T.brillo(X, 2, modo=\"deslumbramiento\")        # sol de frente\n"
  },
  "huella": [
